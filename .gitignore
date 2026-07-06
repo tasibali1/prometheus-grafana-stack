@@ -1,0 +1,18 @@
+# local env, never commit real creds
+.env
+
+# local bind-mounted data if anyone switches off named volumes for testing
+/data/
+/prometheus-data/
+/grafana-data/
+/alertmanager-data/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# editor cruft
+.vscode/
+.idea/
+*.swp
+*~

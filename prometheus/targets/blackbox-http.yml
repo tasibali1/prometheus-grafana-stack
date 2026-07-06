@@ -1,0 +1,14 @@
+# file_sd target list for the blackbox-http job.
+# __address__ here is the probe target itself, not the blackbox exporter -
+# relabel_configs in prometheus.yml rewrites it to __param_target.
+- targets:
+    - https://example.com
+  labels:
+    service: marketing-site
+    env: prod
+
+- targets:
+    - https://example.com/health
+  labels:
+    service: checkout-api
+    env: prod
